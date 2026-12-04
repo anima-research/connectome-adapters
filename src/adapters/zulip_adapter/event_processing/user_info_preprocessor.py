@@ -85,7 +85,7 @@ class UserInfoPreprocessor:
             elif self.adapter_name and mention == self.adapter_name:
                 self.mentions.add(self.adapter_id)
 
-            mention_regex = f"@\*\*{mention}\*\*"
+            mention_regex = rf"@\*\*{re.escape(mention)}\*\*"
             self.updated_content = re.sub(mention_regex, f"<@{mention}>", self.updated_content)
 
         # User ID pattern for mentions: @_**Name|ID**
@@ -95,7 +95,7 @@ class UserInfoPreprocessor:
             if self.adapter_id and user_id == self.adapter_id:
                 self.mentions.add(self.adapter_id)
 
-            mention_regex = f"@_\*\*{username}\|(.*?)\*\*"
+            mention_regex = rf"@_\*\*{re.escape(username)}\|(.*?)\*\*"
             self.updated_content = re.sub(mention_regex, f"<@{username}>", self.updated_content)
 
     def _get_or_create_user(self,
