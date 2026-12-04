@@ -1,5 +1,17 @@
 # Connectome Activity adapters
 
+> **Deprecated / Legacy Repository**
+>
+> `connectome-adapters` belongs to an earlier pre-MCPL architecture and is **no longer actively developed**. New deployments should use the active **MCPL v0.5** server repositories instead:
+>
+> - **Discord:** [anima-research/discord-mcpl](https://github.com/anima-research/discord-mcpl) (or [anima-research/portal](https://github.com/anima-research/portal) for shared-bot fleets)
+> - **Slack:** [anima-research/slack-mcpl](https://github.com/anima-research/slack-mcpl)
+> - **Zulip:** [anima-research/zulip_mcp](https://github.com/anima-research/zulip_mcp)
+> - **Telegram:** [anima-research/telegram-mcpL](https://github.com/anima-research/telegram-mcpL)
+> - **Host & Ecosystem:** [anima-research/connectome-host](https://github.com/anima-research/connectome-host) · [anima-research/mcpl](https://github.com/anima-research/mcpl)
+>
+> The original documentation is preserved below for archival reference.
+
 See [main repository](https://github.com/antra-tess/connectome) for more information.
 For details on architecture see [docs](https://github.com/antra-tess/connectome-adapters/tree/master/docs).
 
